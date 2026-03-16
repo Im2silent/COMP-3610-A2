@@ -1,0 +1,25 @@
+# Data files
+*.parquet
+*.csv
+
+# Raw data folder
+data/raw/
+
+# Downloaded taxi data
+yellow_tripdata_2024-01.parquet
+taxi_zone_lookup.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model artifacts
+*.pkl
+*.joblib
+
+# Environment
+venv/
+.env
